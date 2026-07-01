@@ -1,0 +1,181 @@
+canonical_identifier: bkk:krp/KR6e0075/v1
+canonical_location: https://kanripo.org/bkk/KR6e0075/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 華嚴一乘教義分齊章義苑疏
+  identifiers:
+    alt_id:
+    - X58n0995
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X58/X58n0995.xml
+    old_id: X58n0995
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6e0075_000.yaml, hash: 'sha256:4d104ddc1c59aeee202bb9e287402fe20cd42abe3b252005b3c2695eee8635a3'}
+  - {seq: 1, filename: KR6e0075_001.yaml, hash: 'sha256:d02e56e224b1bc08ee1dcb305279a1dd9b2c11c71aea53f576dc6fa9bc415582'}
+  - {seq: 2, filename: KR6e0075_002.yaml, hash: 'sha256:87ce7c30768a017a95b13112c4dd00974872595d4e0cd9d992e55503f276186c'}
+  - {seq: 3, filename: KR6e0075_003.yaml, hash: 'sha256:63a6a076b66595495298f79b44b50fe072e15b53c009960de7a2d9b07262206f'}
+  - {seq: 4, filename: KR6e0075_004.yaml, hash: 'sha256:caf6f400449585d716301df0435a4fdab5c6d3f5e01f6c43560b416a1f413f71'}
+  - {seq: 5, filename: KR6e0075_005.yaml, hash: 'sha256:3622344aa6c1414d7fa03e82845040ccfeee7952d759bfee4ca51873fae860b5'}
+  - {seq: 6, filename: KR6e0075_006.yaml, hash: 'sha256:11e09c46c32d18ecac4dd6b8609b7fbc4339dec8f245c673788285eb02d3c166'}
+  - {seq: 7, filename: KR6e0075_007.yaml, hash: 'sha256:960cd9ecf5b0526ce3a9be4ad4776496845c29ef09fb3fffe7687d431375f49c'}
+  - {seq: 8, filename: KR6e0075_008.yaml, hash: 'sha256:dc4f577ca0d12a6b9e7878f4e762d57862e3be73fab02b1742643e27e4d4f260'}
+  - {seq: 9, filename: KR6e0075_009.yaml, hash: 'sha256:8762fcd466e84073d750fe52e696bbac8ecbcc7d0ca49b11f7e615d477191cda'}
+  - {seq: 10, filename: KR6e0075_010.yaml, hash: 'sha256:2d233ed7d1814fcd05ed07b026741a4f1380acf876538a44869c5cf0f8b57fe1'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6e0075_000.markers.yaml, hash: 'sha256:611c173f7c6bcc322ee2e93ee9f235d084128a3c32c37042861dd9178653dc1f'}
+  - {seq: 1, role: markers, filename: assets/KR6e0075_001.markers.yaml, hash: 'sha256:ff0cb8259b690dbf9db57d272bc4db63a7badcd0d66c72def1491899d359fac3'}
+  - {seq: 2, role: markers, filename: assets/KR6e0075_002.markers.yaml, hash: 'sha256:ee26926ebb836b3c7e7541186dd8415cffd3c08fcb8ff47f2870987eb609fb6f'}
+  - {seq: 3, role: markers, filename: assets/KR6e0075_003.markers.yaml, hash: 'sha256:d4d297bd4f4f87f10a417ccd787f3eefdb82ef2db9881658009873d5d0eee432'}
+  - {seq: 4, role: markers, filename: assets/KR6e0075_004.markers.yaml, hash: 'sha256:b2d622c4e7e8cba4af49b970a8258a0027bb88a25f816f76060f3f9071dcfb60'}
+  - {seq: 5, role: markers, filename: assets/KR6e0075_005.markers.yaml, hash: 'sha256:489cde4d9b04b4d0df744286669cf84429a2d02ababb0ade113d04af223fd941'}
+  - {seq: 6, role: markers, filename: assets/KR6e0075_006.markers.yaml, hash: 'sha256:b5bf20884022c01d55b068e4967f504ce4c6bb6d415576bdc8e6a2b14b80fb4b'}
+  - {seq: 7, role: markers, filename: assets/KR6e0075_007.markers.yaml, hash: 'sha256:417423680f6b97972fd4a9af49913fca06b6e5e61ec19663c3094d25361a3f78'}
+  - {seq: 8, role: markers, filename: assets/KR6e0075_008.markers.yaml, hash: 'sha256:fb76621fc9bfe894d09603bca428d7242027921d578351be5f69e3de8d1bc949'}
+  - {seq: 9, role: markers, filename: assets/KR6e0075_009.markers.yaml, hash: 'sha256:d03868989a18b51822c6fd5ab6be43219382ff4987e7545368c5b6aa1423e915'}
+  - {seq: 10, role: markers, filename: assets/KR6e0075_010.markers.yaml, hash: 'sha256:1ae4635e0eecfccd86941a19bb271359f38888495becabd4247069c0e3d4b829'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6e0075_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 995-A 華嚴一乘分齊章義苑疏敘
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0075_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 11377
+  label: 華嚴一乘分齊章義苑疏卷第一并序
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0075_X_001-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 華嚴一乘分齊章義苑疏
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6e0075_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 9282
+  label: 華嚴一乘分齊章義苑疏卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6e0075_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 7820
+  label: 華嚴一乘分齊章義苑疏卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6e0075_X_004-juan-start
+    span:
+    - body
+    - 0
+    - 8292
+  label: 華嚴一乘分齊章義苑疏卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6e0075_X_005-juan-start
+    span:
+    - body
+    - 0
+    - 8832
+  label: 華嚴一乘分齊章義苑疏卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6e0075_X_006-juan-start
+    span:
+    - body
+    - 0
+    - 7003
+  label: 華嚴一乘分齊章義苑疏卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6e0075_X_007-juan-start
+    span:
+    - body
+    - 0
+    - 7572
+  label: 華嚴一乘分齊章義苑疏卷第七
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6e0075_X_008-juan-start
+    span:
+    - body
+    - 0
+    - 6949
+  label: 華嚴一乘分齊章義苑疏卷第八
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6e0075_X_009-juan-start
+    span:
+    - body
+    - 0
+    - 8215
+  label: 華嚴一乘分齊章義苑疏卷第九
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6e0075_X_010-juan-start
+    span:
+    - body
+    - 0
+    - 6117
+  label: 華嚴一乘分齊章義苑疏卷第十
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6e0075_X_010-mulu-1
+    span:
+    - body
+    - 5633
+    - 5633
+  label: No. 995-B 義苑後序
+  type: mulu
+  level: 1
+hash: sha256:eb504970a391973c7e56b85b6cb8ad09e451d91eb0e24c473364b7f21276b174
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
