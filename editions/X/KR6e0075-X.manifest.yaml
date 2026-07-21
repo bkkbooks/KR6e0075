@@ -19,7 +19,7 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6e0075_000-X.yaml, hash: 'sha256:da0a593ba19b59fd957fadffe85c31ebcf330666cae4e741dd08d76a00a40ce9'}
+  - {seq: 0, filename: KR6e0075_000-X.yaml, hash: 'sha256:f20490c86f41b33b9b25f752af4d80c89646afff822f8eed0ad977578b0cea19'}
   - {seq: 1, filename: KR6e0075_001-X.yaml, hash: 'sha256:fe2d17261bfe48d95a30c15bda3011cab9f84766ef3772f97caa27cd9ce6dd33'}
   - {seq: 2, filename: KR6e0075_002-X.yaml, hash: 'sha256:a12a9f860a1e00a79f5addcd10b62d7796872d2ed0526dc4d8f78297da15bb17'}
   - {seq: 3, filename: KR6e0075_003-X.yaml, hash: 'sha256:2f810c656010c6c23f554d50ad494e88a21b6f4cc9219858aac74f7ae6434a16'}
@@ -31,7 +31,7 @@ assets:
   - {seq: 9, filename: KR6e0075_009-X.yaml, hash: 'sha256:23140a516012295a6b84487201efd7c301e92d902652cf0c2a263a91c0427c3b'}
   - {seq: 10, filename: KR6e0075_010-X.yaml, hash: 'sha256:7461d152e4208adb165437c8b947a85bdf6751312b5fc5057d10548ad0171d6c'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6e0075_000-X.markers.yaml, hash: 'sha256:66050b7c22d2b9f23e4741e039b321b4e275156e25be0696cf52dd014f12bf9d'}
+  - {seq: 0, role: markers, filename: assets/KR6e0075_000-X.markers.yaml, hash: 'sha256:7df1d2a9474451c0efa12c7b0dd7088aa7749e543518cef614a4ec64a11c822d'}
   - {seq: 1, role: markers, filename: assets/KR6e0075_001-X.markers.yaml, hash: 'sha256:2ba8888e527f296941adb75585f040a7502950b65c6477b1f4476d9a23a65301'}
   - {seq: 2, role: markers, filename: assets/KR6e0075_002-X.markers.yaml, hash: 'sha256:6723e181c39be81879110b69bffc0f43b33cc63eb8589450c38e64d2da6b69d8'}
   - {seq: 3, role: markers, filename: assets/KR6e0075_003-X.markers.yaml, hash: 'sha256:65aa3530813477348e624d9459dcdb57d73c1f5216a8a9c06810dc5cbdebfb20'}
@@ -47,7 +47,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6e0075_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 995-A 華嚴一乘分齊章義苑疏敘
@@ -173,4 +173,4 @@ table_of_contents:
   label: No. 995-B 義苑後序
   type: mulu
   level: 1
-hash: sha256:e46078b71d15900c9811ccf8314c125afcb76b36eb20550e5ff62257a4dc9598
+hash: sha256:473506ac9782a91116068d92f5cca9f46b695021e706d7abb30cac24d5587b9b
